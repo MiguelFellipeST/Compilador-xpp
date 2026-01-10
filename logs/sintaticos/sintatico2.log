@@ -1,0 +1,79 @@
+=== Analise Lexíca e Sintática da linguagem X++ ===
+Arquivo analisado: sintatico2.xpp
+-----------------------------------
+Analisador Léxico:
+<CLASS, "class", Linha: 1>
+<IDENT, "Veiculo", Linha: 1>
+<LBRACE, "{", Linha: 1>
+<INT, "int", Linha: 2>
+<IDENT, "rodas", Linha: 2>
+<SEMICOLON, ";", Linha: 2>
+<CONSTRUCTOR, "constructor", Linha: 3>
+<LPAREN, "(", Linha: 3>
+<INT, "int", Linha: 3>
+<IDENT, "r", Linha: 3>
+<RPAREN, ")", Linha: 3>
+<LBRACE, "{", Linha: 3>
+<IDENT, "rodas", Linha: 4>
+<ASSIGN, "=", Linha: 4>
+<IDENT, "r", Linha: 4>
+<SEMICOLON, ";", Linha: 4>
+<RBRACE, "}", Linha: 5>
+<RBRACE, "}", Linha: 6>
+<CLASS, "class", Linha: 8>
+<IDENT, "Carro", Linha: 8>
+<EXTENDS, "extends", Linha: 8>
+<IDENT, "Veiculo", Linha: 8>
+<LBRACE, "{", Linha: 8>
+<STRING, "string", Linha: 9>
+<IDENT, "modelo", Linha: 9>
+<SEMICOLON, ";", Linha: 9>
+<CONSTRUCTOR, "constructor", Linha: 11>
+<LPAREN, "(", Linha: 11>
+<STRING, "string", Linha: 11>
+<IDENT, "m", Linha: 11>
+<RPAREN, ")", Linha: 11>
+<LBRACE, "{", Linha: 11>
+<IDENT, "modelo", Linha: 12>
+<ASSIGN, "=", Linha: 12>
+<IDENT, "m", Linha: 12>
+<SEMICOLON, ";", Linha: 12>
+<SUPER, "super", Linha: 13>
+<LPAREN, "(", Linha: 13>
+<INT_CONST, "4", Linha: 13>
+<RPAREN, ")", Linha: 13>
+<SEMICOLON, ";", Linha: 13>
+<RBRACE, "}", Linha: 14>
+<INT, "int", Linha: 16>
+<IDENT, "verificar", Linha: 16>
+<LPAREN, "(", Linha: 16>
+<RPAREN, ")", Linha: 16>
+<LBRACE, "{", Linha: 16>
+<IF, "if", Linha: 17>
+<LPAREN, "(", Linha: 17>
+<IDENT, "rodas", Linha: 17>
+<GE, ">=", Linha: 17>
+<INT_CONST, "4", Linha: 17>
+<RPAREN, ")", Linha: 17>
+<LBRACE, "{", Linha: 17>
+<PRINT, "print", Linha: 18>
+<STRING_CONST, "Carro Seguro", Linha: 18>
+<SEMICOLON, ";", Linha: 18>
+<RBRACE, "}", Linha: 19>
+<ELSE, "else", Linha: 19>
+<LBRACE, "{", Linha: 19>
+<PRINT, "print", Linha: 20>
+<STRING_CONST, "Cuidado", Linha: 20>
+<SEMICOLON, ";", Linha: 20>
+<RBRACE, "}", Linha: 21>
+<RETURN, "return", Linha: 22>
+<INT_CONST, "1", Linha: 22>
+<SEMICOLON, ";", Linha: 22>
+<RBRACE, "}", Linha: 23>
+<RBRACE, "}", Linha: 24>
+<EOF, "EOF", Linha: 24>
+-----------------------------------
+Analisador Sintático:
+STATUS: SUCESSO
+O código está sintaticamente correto.
+===================================

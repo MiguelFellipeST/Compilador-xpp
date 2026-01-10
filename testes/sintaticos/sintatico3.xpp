@@ -1,0 +1,20 @@
+class VetorTeste {
+    int[] dados;
+    
+    constructor() {
+        dados = new int[10];
+    }
+
+    int executar() {
+        int i;
+        int temp;
+        
+        for (i = 0; i < 10; i = i + 1) {
+            read temp;
+            dados[i] = temp;
+        }
+        
+        print "Leitura Concluida";
+        return 0;
+    }
+}

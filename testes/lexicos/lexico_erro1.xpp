@@ -1,0 +1,9 @@
+class ErroChar {
+    int valor;
+    
+    constructor() {
+        valor = 10;
+        valor = valor @ 2; 
+        // O simbolo @ Nao existe na tabela de tokens, vai gerar um Token.ERROR na linha de cima
+    }
+}

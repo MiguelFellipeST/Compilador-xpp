@@ -1,0 +1,10 @@
+class ErroIf {
+    int verificar(int n) {
+        if (n > 0 { 
+            // Erro sintatico
+            // Faltou o parentese de fechamento ")" depois do 0
+            print "Positivo";
+        }
+        return 0;
+    }
+}

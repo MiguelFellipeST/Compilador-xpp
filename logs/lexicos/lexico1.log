@@ -1,0 +1,33 @@
+=== Analise Lexíca e Sintática da linguagem X++ ===
+Arquivo analisado: lexico1.xpp
+-----------------------------------
+Analisador Léxico:
+<CLASS, "class", Linha: 1>
+<IDENT, "TesteSimples", Linha: 1>
+<LBRACE, "{", Linha: 1>
+<INT, "int", Linha: 2>
+<IDENT, "contador", Linha: 2>
+<SEMICOLON, ";", Linha: 2>
+<STRING, "string", Linha: 3>
+<IDENT, "mensagem", Linha: 3>
+<SEMICOLON, ";", Linha: 3>
+<CONSTRUCTOR, "constructor", Linha: 5>
+<LPAREN, "(", Linha: 5>
+<RPAREN, ")", Linha: 5>
+<LBRACE, "{", Linha: 5>
+<IDENT, "contador", Linha: 6>
+<ASSIGN, "=", Linha: 6>
+<INT_CONST, "100", Linha: 6>
+<SEMICOLON, ";", Linha: 6>
+<IDENT, "mensagem", Linha: 7>
+<ASSIGN, "=", Linha: 7>
+<STRING_CONST, "Ola Mundo", Linha: 7>
+<SEMICOLON, ";", Linha: 7>
+<RBRACE, "}", Linha: 8>
+<RBRACE, "}", Linha: 9>
+<EOF, "EOF", Linha: 9>
+-----------------------------------
+Analisador Sintático:
+STATUS: SUCESSO
+O código está sintaticamente correto.
+===================================

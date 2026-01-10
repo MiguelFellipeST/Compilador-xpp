@@ -1,0 +1,68 @@
+=== Analise Lexíca e Sintática da linguagem X++ ===
+Arquivo analisado: lexico3.xpp
+-----------------------------------
+Analisador Léxico:
+<CLASS, "class", Linha: 1>
+<IDENT, "ListaNomes", Linha: 1>
+<LBRACE, "{", Linha: 1>
+<STRING, "string", Linha: 2>
+<LBRACKET, "[", Linha: 2>
+<RBRACKET, "]", Linha: 2>
+<IDENT, "nomes", Linha: 2>
+<SEMICOLON, ";", Linha: 2>
+<CONSTRUCTOR, "constructor", Linha: 4>
+<LPAREN, "(", Linha: 4>
+<RPAREN, ")", Linha: 4>
+<LBRACE, "{", Linha: 4>
+<IDENT, "nomes", Linha: 5>
+<ASSIGN, "=", Linha: 5>
+<NEW, "new", Linha: 5>
+<STRING, "string", Linha: 5>
+<LBRACKET, "[", Linha: 5>
+<INT_CONST, "5", Linha: 5>
+<RBRACKET, "]", Linha: 5>
+<SEMICOLON, ";", Linha: 5>
+<RBRACE, "}", Linha: 6>
+<INT, "int", Linha: 8>
+<IDENT, "processar", Linha: 8>
+<LPAREN, "(", Linha: 8>
+<RPAREN, ")", Linha: 8>
+<LBRACE, "{", Linha: 8>
+<INT, "int", Linha: 9>
+<IDENT, "i", Linha: 9>
+<SEMICOLON, ";", Linha: 9>
+<FOR, "for", Linha: 10>
+<LPAREN, "(", Linha: 10>
+<IDENT, "i", Linha: 10>
+<ASSIGN, "=", Linha: 10>
+<INT_CONST, "0", Linha: 10>
+<SEMICOLON, ";", Linha: 10>
+<IDENT, "i", Linha: 10>
+<LT, "<", Linha: 10>
+<INT_CONST, "5", Linha: 10>
+<SEMICOLON, ";", Linha: 10>
+<IDENT, "i", Linha: 10>
+<ASSIGN, "=", Linha: 10>
+<IDENT, "i", Linha: 10>
+<PLUS, "+", Linha: 10>
+<INT_CONST, "1", Linha: 10>
+<RPAREN, ")", Linha: 10>
+<LBRACE, "{", Linha: 10>
+<PRINT, "print", Linha: 11>
+<IDENT, "nomes", Linha: 11>
+<LBRACKET, "[", Linha: 11>
+<IDENT, "i", Linha: 11>
+<RBRACKET, "]", Linha: 11>
+<SEMICOLON, ";", Linha: 11>
+<RBRACE, "}", Linha: 12>
+<RETURN, "return", Linha: 13>
+<INT_CONST, "0", Linha: 13>
+<SEMICOLON, ";", Linha: 13>
+<RBRACE, "}", Linha: 14>
+<RBRACE, "}", Linha: 15>
+<EOF, "EOF", Linha: 15>
+-----------------------------------
+Analisador Sintático:
+STATUS: SUCESSO
+O código está sintaticamente correto.
+===================================

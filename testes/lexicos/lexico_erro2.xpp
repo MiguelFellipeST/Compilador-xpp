@@ -1,0 +1,9 @@
+class ErroString {
+    string texto;
+    
+    int teste() {
+        texto = "Esta string nunca fecha aspas... ;
+        // Faltou a aspas de fechamento antes do ponto e virgula, Lexico vai acusar string nao fechada
+        return 0;
+    }
+}

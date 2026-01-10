@@ -1,0 +1,13 @@
+class Ponto {
+    int x;
+    int y;
+    
+    constructor(int a, int b) {
+        x = a;
+        y = b;
+    }
+
+    int getX() {
+        return x;
+    }
+}

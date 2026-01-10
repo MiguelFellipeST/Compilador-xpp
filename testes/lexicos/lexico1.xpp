@@ -1,0 +1,9 @@
+class TesteSimples {
+    int contador;
+    string mensagem;
+    
+    constructor() {
+        contador = 100;
+        mensagem = "Ola Mundo";
+    }
+}

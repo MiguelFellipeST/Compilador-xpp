@@ -1,0 +1,12 @@
+class ErroDeclaracao {
+    int teste() {
+        int x = 10; 
+        // ERRO SINTATICO AQUI
+        // A gramatica exige:
+        // int x;
+        // tem que ter a declaração do tipo da variavel em um linha separada e depois a declaração do valor:
+        // x = 10;
+        // O analisador vai esperar um ";" depois do "x" e vai encontrar "="
+        return x;
+    }
+}

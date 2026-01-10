@@ -1,0 +1,47 @@
+=== Analise Lexíca e Sintática da linguagem X++ ===
+Arquivo analisado: sintatico1.xpp
+-----------------------------------
+Analisador Léxico:
+<CLASS, "class", Linha: 1>
+<IDENT, "Ponto", Linha: 1>
+<LBRACE, "{", Linha: 1>
+<INT, "int", Linha: 2>
+<IDENT, "x", Linha: 2>
+<SEMICOLON, ";", Linha: 2>
+<INT, "int", Linha: 3>
+<IDENT, "y", Linha: 3>
+<SEMICOLON, ";", Linha: 3>
+<CONSTRUCTOR, "constructor", Linha: 5>
+<LPAREN, "(", Linha: 5>
+<INT, "int", Linha: 5>
+<IDENT, "a", Linha: 5>
+<COMMA, ",", Linha: 5>
+<INT, "int", Linha: 5>
+<IDENT, "b", Linha: 5>
+<RPAREN, ")", Linha: 5>
+<LBRACE, "{", Linha: 5>
+<IDENT, "x", Linha: 6>
+<ASSIGN, "=", Linha: 6>
+<IDENT, "a", Linha: 6>
+<SEMICOLON, ";", Linha: 6>
+<IDENT, "y", Linha: 7>
+<ASSIGN, "=", Linha: 7>
+<IDENT, "b", Linha: 7>
+<SEMICOLON, ";", Linha: 7>
+<RBRACE, "}", Linha: 8>
+<INT, "int", Linha: 10>
+<IDENT, "getX", Linha: 10>
+<LPAREN, "(", Linha: 10>
+<RPAREN, ")", Linha: 10>
+<LBRACE, "{", Linha: 10>
+<RETURN, "return", Linha: 11>
+<IDENT, "x", Linha: 11>
+<SEMICOLON, ";", Linha: 11>
+<RBRACE, "}", Linha: 12>
+<RBRACE, "}", Linha: 13>
+<EOF, "EOF", Linha: 13>
+-----------------------------------
+Analisador Sintático:
+STATUS: SUCESSO
+O código está sintaticamente correto.
+===================================

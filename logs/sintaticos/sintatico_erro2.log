@@ -1,0 +1,35 @@
+=== Analise Lexíca e Sintática da linguagem X++ ===
+Arquivo analisado: sintatico_erro2.xpp
+-----------------------------------
+Analisador Léxico:
+<CLASS, "class", Linha: 1>
+<IDENT, "ErroIf", Linha: 1>
+<LBRACE, "{", Linha: 1>
+<INT, "int", Linha: 2>
+<IDENT, "verificar", Linha: 2>
+<LPAREN, "(", Linha: 2>
+<INT, "int", Linha: 2>
+<IDENT, "n", Linha: 2>
+<RPAREN, ")", Linha: 2>
+<LBRACE, "{", Linha: 2>
+<IF, "if", Linha: 3>
+<LPAREN, "(", Linha: 3>
+<IDENT, "n", Linha: 3>
+<GT, ">", Linha: 3>
+<INT_CONST, "0", Linha: 3>
+<LBRACE, "{", Linha: 3>
+<PRINT, "print", Linha: 6>
+<STRING_CONST, "Positivo", Linha: 6>
+<SEMICOLON, ";", Linha: 6>
+<RBRACE, "}", Linha: 7>
+<RETURN, "return", Linha: 8>
+<INT_CONST, "0", Linha: 8>
+<SEMICOLON, ";", Linha: 8>
+<RBRACE, "}", Linha: 9>
+<RBRACE, "}", Linha: 10>
+<EOF, "EOF", Linha: 10>
+-----------------------------------
+Analisador Sintático:
+STATUS: ERRO SINTÁTICO
+Erro Sintático (Linha 3): Esperado: RPAREN, mas encontrado: LBRACE no token {
+===================================

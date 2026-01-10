@@ -1,0 +1,78 @@
+=== Analise Lexíca e Sintática da linguagem X++ ===
+Arquivo analisado: sintatico3.xpp
+-----------------------------------
+Analisador Léxico:
+<CLASS, "class", Linha: 1>
+<IDENT, "VetorTeste", Linha: 1>
+<LBRACE, "{", Linha: 1>
+<INT, "int", Linha: 2>
+<LBRACKET, "[", Linha: 2>
+<RBRACKET, "]", Linha: 2>
+<IDENT, "dados", Linha: 2>
+<SEMICOLON, ";", Linha: 2>
+<CONSTRUCTOR, "constructor", Linha: 4>
+<LPAREN, "(", Linha: 4>
+<RPAREN, ")", Linha: 4>
+<LBRACE, "{", Linha: 4>
+<IDENT, "dados", Linha: 5>
+<ASSIGN, "=", Linha: 5>
+<NEW, "new", Linha: 5>
+<INT, "int", Linha: 5>
+<LBRACKET, "[", Linha: 5>
+<INT_CONST, "10", Linha: 5>
+<RBRACKET, "]", Linha: 5>
+<SEMICOLON, ";", Linha: 5>
+<RBRACE, "}", Linha: 6>
+<INT, "int", Linha: 8>
+<IDENT, "executar", Linha: 8>
+<LPAREN, "(", Linha: 8>
+<RPAREN, ")", Linha: 8>
+<LBRACE, "{", Linha: 8>
+<INT, "int", Linha: 9>
+<IDENT, "i", Linha: 9>
+<SEMICOLON, ";", Linha: 9>
+<INT, "int", Linha: 10>
+<IDENT, "temp", Linha: 10>
+<SEMICOLON, ";", Linha: 10>
+<FOR, "for", Linha: 12>
+<LPAREN, "(", Linha: 12>
+<IDENT, "i", Linha: 12>
+<ASSIGN, "=", Linha: 12>
+<INT_CONST, "0", Linha: 12>
+<SEMICOLON, ";", Linha: 12>
+<IDENT, "i", Linha: 12>
+<LT, "<", Linha: 12>
+<INT_CONST, "10", Linha: 12>
+<SEMICOLON, ";", Linha: 12>
+<IDENT, "i", Linha: 12>
+<ASSIGN, "=", Linha: 12>
+<IDENT, "i", Linha: 12>
+<PLUS, "+", Linha: 12>
+<INT_CONST, "1", Linha: 12>
+<RPAREN, ")", Linha: 12>
+<LBRACE, "{", Linha: 12>
+<READ, "read", Linha: 13>
+<IDENT, "temp", Linha: 13>
+<SEMICOLON, ";", Linha: 13>
+<IDENT, "dados", Linha: 14>
+<LBRACKET, "[", Linha: 14>
+<IDENT, "i", Linha: 14>
+<RBRACKET, "]", Linha: 14>
+<ASSIGN, "=", Linha: 14>
+<IDENT, "temp", Linha: 14>
+<SEMICOLON, ";", Linha: 14>
+<RBRACE, "}", Linha: 15>
+<PRINT, "print", Linha: 17>
+<STRING_CONST, "Leitura Concluida", Linha: 17>
+<SEMICOLON, ";", Linha: 17>
+<RETURN, "return", Linha: 18>
+<INT_CONST, "0", Linha: 18>
+<SEMICOLON, ";", Linha: 18>
+<RBRACE, "}", Linha: 19>
+<RBRACE, "}", Linha: 20>
+<EOF, "EOF", Linha: 20>
+-----------------------------------
+Analisador Sintático:
+STATUS: SUCESSO
+O código está sintaticamente correto.
+===================================

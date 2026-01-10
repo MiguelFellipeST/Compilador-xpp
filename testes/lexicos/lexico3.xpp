@@ -1,0 +1,15 @@
+class ListaNomes {
+    string[] nomes;
+    
+    constructor() {
+        nomes = new string[5];
+    }
+
+    int processar() {
+        int i;
+        for (i = 0; i < 5; i = i + 1) {
+            print nomes[i];
+        }
+        return 0;
+    }
+}

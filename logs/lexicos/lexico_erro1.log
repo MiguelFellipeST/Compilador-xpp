@@ -1,0 +1,32 @@
+=== Analise Lexíca e Sintática da linguagem X++ ===
+Arquivo analisado: lexico_erro1.xpp
+-----------------------------------
+Analisador Léxico:
+<CLASS, "class", Linha: 1>
+<IDENT, "ErroChar", Linha: 1>
+<LBRACE, "{", Linha: 1>
+<INT, "int", Linha: 2>
+<IDENT, "valor", Linha: 2>
+<SEMICOLON, ";", Linha: 2>
+<CONSTRUCTOR, "constructor", Linha: 4>
+<LPAREN, "(", Linha: 4>
+<RPAREN, ")", Linha: 4>
+<LBRACE, "{", Linha: 4>
+<IDENT, "valor", Linha: 5>
+<ASSIGN, "=", Linha: 5>
+<INT_CONST, "10", Linha: 5>
+<SEMICOLON, ";", Linha: 5>
+<IDENT, "valor", Linha: 6>
+<ASSIGN, "=", Linha: 6>
+<IDENT, "valor", Linha: 6>
+<ERROR, "@", Linha: 6>
+>>> ERRO LÉXICO NA LINHA 6: @
+<INT_CONST, "2", Linha: 6>
+<SEMICOLON, ";", Linha: 6>
+<RBRACE, "}", Linha: 8>
+<RBRACE, "}", Linha: 9>
+<EOF, "EOF", Linha: 9>
+-----------------------------------
+Analisador Sintático:
+ERRO: O código contém erros léxicos, não é necessário a tentativa de análise sintática.
+===================================

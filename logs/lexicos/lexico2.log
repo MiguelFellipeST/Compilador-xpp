@@ -1,0 +1,72 @@
+=== Analise Lexíca e Sintática da linguagem X++ ===
+Arquivo analisado: lexico2.xpp
+-----------------------------------
+Analisador Léxico:
+<CLASS, "class", Linha: 1>
+<IDENT, "Calculos", Linha: 1>
+<LBRACE, "{", Linha: 1>
+<INT, "int", Linha: 2>
+<IDENT, "x", Linha: 2>
+<SEMICOLON, ";", Linha: 2>
+<INT, "int", Linha: 3>
+<IDENT, "y", Linha: 3>
+<SEMICOLON, ";", Linha: 3>
+<INT, "int", Linha: 4>
+<IDENT, "resultado", Linha: 4>
+<SEMICOLON, ";", Linha: 4>
+<INT, "int", Linha: 6>
+<IDENT, "calcular", Linha: 6>
+<LPAREN, "(", Linha: 6>
+<RPAREN, ")", Linha: 6>
+<LBRACE, "{", Linha: 6>
+<IDENT, "x", Linha: 7>
+<ASSIGN, "=", Linha: 7>
+<INT_CONST, "50", Linha: 7>
+<SEMICOLON, ";", Linha: 7>
+<IDENT, "y", Linha: 8>
+<ASSIGN, "=", Linha: 8>
+<INT_CONST, "10", Linha: 8>
+<SEMICOLON, ";", Linha: 8>
+<IF, "if", Linha: 10>
+<LPAREN, "(", Linha: 10>
+<IDENT, "x", Linha: 10>
+<GT, ">", Linha: 10>
+<IDENT, "y", Linha: 10>
+<RPAREN, ")", Linha: 10>
+<LBRACE, "{", Linha: 10>
+<IDENT, "resultado", Linha: 11>
+<ASSIGN, "=", Linha: 11>
+<LPAREN, "(", Linha: 11>
+<IDENT, "x", Linha: 11>
+<MULT, "*", Linha: 11>
+<IDENT, "y", Linha: 11>
+<RPAREN, ")", Linha: 11>
+<PLUS, "+", Linha: 11>
+<INT_CONST, "5", Linha: 11>
+<SEMICOLON, ";", Linha: 11>
+<RBRACE, "}", Linha: 12>
+<IF, "if", Linha: 14>
+<LPAREN, "(", Linha: 14>
+<IDENT, "x", Linha: 14>
+<NEQ, "!=", Linha: 14>
+<IDENT, "y", Linha: 14>
+<RPAREN, ")", Linha: 14>
+<LBRACE, "{", Linha: 14>
+<IDENT, "resultado", Linha: 15>
+<ASSIGN, "=", Linha: 15>
+<IDENT, "resultado", Linha: 15>
+<MINUS, "-", Linha: 15>
+<INT_CONST, "1", Linha: 15>
+<SEMICOLON, ";", Linha: 15>
+<RBRACE, "}", Linha: 16>
+<RETURN, "return", Linha: 18>
+<IDENT, "resultado", Linha: 18>
+<SEMICOLON, ";", Linha: 18>
+<RBRACE, "}", Linha: 19>
+<RBRACE, "}", Linha: 20>
+<EOF, "EOF", Linha: 20>
+-----------------------------------
+Analisador Sintático:
+STATUS: SUCESSO
+O código está sintaticamente correto.
+===================================

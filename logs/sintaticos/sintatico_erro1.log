@@ -1,0 +1,28 @@
+=== Analise Lexíca e Sintática da linguagem X++ ===
+Arquivo analisado: sintatico_erro1.xpp
+-----------------------------------
+Analisador Léxico:
+<CLASS, "class", Linha: 1>
+<IDENT, "ErroDeclaracao", Linha: 1>
+<LBRACE, "{", Linha: 1>
+<INT, "int", Linha: 2>
+<IDENT, "teste", Linha: 2>
+<LPAREN, "(", Linha: 2>
+<RPAREN, ")", Linha: 2>
+<LBRACE, "{", Linha: 2>
+<INT, "int", Linha: 3>
+<IDENT, "x", Linha: 3>
+<ASSIGN, "=", Linha: 3>
+<INT_CONST, "10", Linha: 3>
+<SEMICOLON, ";", Linha: 3>
+<RETURN, "return", Linha: 10>
+<IDENT, "x", Linha: 10>
+<SEMICOLON, ";", Linha: 10>
+<RBRACE, "}", Linha: 11>
+<RBRACE, "}", Linha: 12>
+<EOF, "EOF", Linha: 12>
+-----------------------------------
+Analisador Sintático:
+STATUS: ERRO SINTÁTICO
+Erro Sintático (Linha 3): Esperado: SEMICOLON, mas encontrado: ASSIGN no token =
+===================================

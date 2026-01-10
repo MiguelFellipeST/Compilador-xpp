@@ -1,0 +1,24 @@
+class Veiculo {
+    int rodas;
+    constructor(int r) {
+        rodas = r;
+    }
+}
+
+class Carro extends Veiculo {
+    string modelo;
+    
+    constructor(string m) {
+        modelo = m;
+        super(4);
+    }
+
+    int verificar() {
+        if (rodas >= 4) {
+            print "Carro Seguro";
+        } else {
+            print "Cuidado";
+        }
+        return 1;
+    }
+}
