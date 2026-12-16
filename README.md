@@ -1,5 +1,11 @@
 # Compilador X++ - Trabalho Prático - Compiladores
 
+> 🇺🇸 **English summary**
+>
+> **X++ Compiler** is a lexical and syntax analyzer for the X++ language (Delamaro, 2004), built for the Compilers course. The lexer turns the source code into tokens with line tracking, and the recursive descent parser validates the grammar, reporting the exact line and unexpected token for every error. It runs an automated suite of 10 test files and writes a log for each one.
+>
+> **Tech:** Java
+
 ## Descrição do Projeto
 Este documento apresenta o Trabalho Prático da disciplina de Compiladores, feito por Miguel Fellipe de Souza Teixeira, desenvolvido como parte do curso de Engenharia de Computação do Instituto Federal de Minas Gerais de Bambuí (IFMG-Bambuí).
 
